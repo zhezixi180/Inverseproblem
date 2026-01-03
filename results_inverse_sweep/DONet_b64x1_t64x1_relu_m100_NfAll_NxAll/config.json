@@ -1,0 +1,20 @@
+{
+  "name": "DONet_b64x1_t64x1_relu_m100_NfAll_NxAll",
+  "m": 100,
+  "nfunc": null,
+  "nx": null,
+  "branch_layers": [
+    100,
+    64,
+    64
+  ],
+  "trunk_layers": [
+    1,
+    64,
+    64
+  ],
+  "activation": "relu",
+  "lr": 0.001,
+  "iters": 10000,
+  "seed": 42
+}

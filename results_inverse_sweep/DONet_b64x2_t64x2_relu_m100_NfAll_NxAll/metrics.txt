@@ -1,0 +1,5 @@
+name: DONet_b64x2_t64x2_relu_m100_NfAll_NxAll
+mse_all: 3.98855627e-05
+mean_rel_l2: 2.20090132e-02
+max_rel_l2: 5.96161723e-01
+train_seconds: 53.12

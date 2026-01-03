@@ -1,0 +1,5 @@
+name: DONet_b64x1_t64x1_swish_m50_NfAll_Nx50
+mse_all: 3.48177331e-04
+mean_rel_l2: 6.57614321e-02
+max_rel_l2: 2.51668501e+00
+train_seconds: 41.20

@@ -1,0 +1,5 @@
+name: DONet_b64x1_t64x1_tanh_m100_NfAll_NxAll
+mse_all: 2.61087029e-04
+mean_rel_l2: 2.90852655e-02
+max_rel_l2: 4.08988774e-01
+train_seconds: 42.15

@@ -1,0 +1,20 @@
+{
+  "name": "DONet_b64x1_t64x1_swish_m50_NfAll_Nx50",
+  "m": 50,
+  "nfunc": null,
+  "nx": 50,
+  "branch_layers": [
+    50,
+    64,
+    64
+  ],
+  "trunk_layers": [
+    1,
+    64,
+    64
+  ],
+  "activation": "swish",
+  "lr": 0.001,
+  "iters": 10000,
+  "seed": 42
+}
